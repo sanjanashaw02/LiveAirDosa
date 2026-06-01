@@ -1026,6 +1026,12 @@
                                 <feGaussianBlur stdDeviation="6" result="blur" />
                                 <feComposite in="SourceGraphic" in2="blur" operator="over" />
                             </filter>
+                            <linearGradient id="dosa-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="hsl(38, 92%, 42%)" />
+                                <stop offset="35%" stop-color="hsl(42, 95%, 58%)" />
+                                <stop offset="65%" stop-color="hsl(38, 92%, 52%)" />
+                                <stop offset="100%" stop-color="hsl(32, 95%, 45%)" />
+                            </linearGradient>
                         </defs>
 
                         <!-- Drone Arm Connections -->
@@ -1073,14 +1079,26 @@
                         <path class="steam-line steam-2" d="M 240 235 Q 235 220 245 210 T 240 190" stroke="var(--primary-dosa)" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5" />
                         <path class="steam-line steam-3" d="M 265 235 Q 260 220 270 210 T 265 190" stroke="var(--primary-dosa)" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5" />
 
-                        <!-- Thermal Container / Crispy Box -->
-                        <rect x="190" y="245" width="100" height="65" rx="12" fill="hsl(24, 95%, 15%)" stroke="var(--primary-dosa)" stroke-width="4" filter="url(#neon-glow)" />
+                        <!-- Thermal Container / Crispy Box (Glassmorphic Window) -->
+                        <rect x="190" y="245" width="100" height="65" rx="12" fill="rgba(249, 115, 22, 0.12)" stroke="var(--primary-dosa)" stroke-width="3" filter="url(#neon-glow)" />
                         
+                        <!-- Crispy Rolled Dosa Inside Container -->
+                        <!-- Dosa Cylinder Body -->
+                        <rect x="200" y="260" width="80" height="24" rx="12" fill="url(#dosa-gradient)" stroke="hsl(32, 95%, 35%)" stroke-width="1.5" />
+                        <!-- Left End of Rolled Dosa -->
+                        <ellipse cx="200" cy="272" rx="4" ry="12" fill="hsl(32, 95%, 30%)" />
+                        <ellipse cx="200" cy="272" rx="2" ry="7" fill="hsl(24, 95%, 15%)" />
+                        <!-- Right End of Rolled Dosa -->
+                        <ellipse cx="280" cy="272" rx="4" ry="12" fill="hsl(38, 92%, 48%)" />
+                        <!-- Roasted Brown Griddle Spots for texture -->
+                        <ellipse cx="218" cy="268" rx="6" ry="2" fill="hsl(24, 95%, 22%)" opacity="0.6" />
+                        <ellipse cx="245" cy="274" rx="10" ry="3" fill="hsl(24, 95%, 22%)" opacity="0.6" />
+                        <ellipse cx="262" cy="265" rx="7" ry="2.5" fill="hsl(24, 95%, 22%)" opacity="0.6" />
+
                         <!-- Crisp Indicator Neon strip -->
-                        <rect x="210" y="290" width="60" height="6" rx="3" fill="var(--primary-dosa)" />
-                        <!-- AirDosa Branding icon in center of thermal box -->
-                        <circle cx="240" cy="272" r="12" fill="var(--primary-dosa)" />
-                        <path d="M 235 272 L 245 272 M 240 267 L 240 277" stroke="hsl(24, 95%, 15%)" stroke-width="2" stroke-linecap="round" />
+                        <rect x="210" y="295" width="60" height="4" rx="2" fill="var(--primary-dosa)" />
+                        <!-- Neon branding logo in center of thermal box -->
+                        <circle cx="240" cy="272" r="10" fill="var(--primary-dosa)" opacity="0.15" />
                     </svg>
                 </div>
             </div>
